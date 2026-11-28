@@ -131,3 +131,4 @@ This file is the only context that carries between prompts and sessions. Keep it
 
 - **Assets:** centered logo uses `src/assets/brand/logo-poster.png`; favicon uses `src/assets/brand/loader-logo.svg`; local fonts are Outfit variable and Barlow Condensed 700/900 in `src/assets/fonts/` (asset README).
 - **Background:** live page body computed to `rgb(12, 13, 27)` (`#0c0d1b`) at the desktop browser viewport on 2026-11-28.
+- **Starter screen:** logo is capped at 36rem wide and 80svh high; verified fully visible at 375×812, 667×375, and 1440×900.
